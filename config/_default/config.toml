@@ -6,3 +6,6 @@ copyright = "Oğuzhan Katlı"
 
 [pagination]
     pagerSize = 5
+
+[services.googleAnalytics]
+    id = "G-H2S23EEXJ9"
