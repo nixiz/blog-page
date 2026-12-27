@@ -1,0 +1,7 @@
+[pagination]
+    jumpToPage = "Sayfaya git"
+    jump = "Git"
+    pressEnter = "Gitmek için Enter tuşuna basın"
+
+[search]
+    placeholder = "Bir şeyler yazın…"

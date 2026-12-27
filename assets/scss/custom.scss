@@ -1,3 +1,11 @@
-/*
-    You can add your own custom styles here.
-*/
+// Keep the code samples and diagrams on covers visible at narrow widths.
+.article-list article .article-image img,
+.article-page .main-article .article-header .article-image img {
+    display: block;
+    object-fit: contain;
+    background: white;
+}
+
+.article-list article .article-image img[src$=".svg"] {
+    background: #f3f6f9;
+}

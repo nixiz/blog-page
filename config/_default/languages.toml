@@ -1,0 +1,19 @@
+[en]
+    label = "English"
+    locale = "en-US"
+    contentDir = "content/en"
+    title = "Coding Notes"
+    weight = 1
+
+    [en.params.sidebar]
+        subtitle = "Oğuzhan Katlı · Notes on C++, concurrency and systems programming"
+
+[tr]
+    label = "Türkçe"
+    locale = "tr-TR"
+    contentDir = "content/tr"
+    title = "Yazılım Notları"
+    weight = 2
+
+    [tr.params.sidebar]
+        subtitle = "Oğuzhan Katlı · C++, eşzamanlılık ve sistem programlama üzerine notlar"
